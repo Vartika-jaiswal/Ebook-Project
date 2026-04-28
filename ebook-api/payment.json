@@ -1,0 +1,53 @@
+{
+  "entity": "event",
+  "account_id": "acc_SL7JSN5vDrfFsS",
+  "event": "payment.captured",
+  "contains": [
+    "payment"
+  ],
+  "payload": {
+    "payment": {
+      "entity": {
+        "id": "pay_SbmWznzewVO6dR",
+        "entity": "payment",
+        "amount": 36000,
+        "currency": "INR",
+        "status": "captured",
+        "order_id": "order_SbmWg8YDKb0Shd",
+        "invoice_id": null,
+        "international": false,
+        "method": "netbanking",
+        "amount_refunded": 0,
+        "refund_status": null,
+        "captured": true,
+        "description": null,
+        "card_id": null,
+        "bank": "BARB_R",
+        "wallet": null,
+        "vpa": null,
+        "email": "rahul@gmail.com",
+        "contact": "+918759875983",
+        "notes": {
+          "name": "rahul rai",
+          "user": "69d2762e0e82bbb8c05786f3",
+          "ebook": "69ab08f3cb57d0661d37b4ef",
+          "discount": "10"
+        },
+        "fee": 850,
+        "tax": 130,
+        "error_code": null,
+        "error_description": null,
+        "error_source": null,
+        "error_step": null,
+        "error_reason": null,
+        "acquirer_data": {
+          "bank_transaction_id": "3778108"
+        },
+        "created_at": 1775822319,
+        "reward": null,
+        "base_amount": 36000
+      }
+    }
+  },
+  "created_at": 1775822328
+}

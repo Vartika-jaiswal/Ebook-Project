@@ -1,0 +1,18 @@
+import { readFileSync, writeFileSync } from "fs";
+import path from "path";
+import camelCase from "./case";
+
+export const endpointSetup = (feature: string) =>{
+  const name = camelCase(feature);
+  const root = process.cwd();
+  const serverFile = path.join(root,"src","index.ts")
+  const contents = readFileSync(serverFile,"utf-8")
+  const arr = contents.split("\n")
+  console.log(arr);
+  arr.push(`\nimport ${name}Router from './${feature}/${feature}.routes'`)
+
+  arr.push(`app.use('/${feature}', ${name}Router)`)
+  writeFileSync(serverFile,arr.join("\n").toString())
+  return true
+}
+ 
